@@ -1,0 +1,55 @@
+{
+  "run": "pulsar-subhalo-inference-smoke",
+  "model": "RandomForestRegressor ensemble baseline",
+  "metrics": {
+    "rmse_log10_mass_ratio": 0.28559016640571094,
+    "mae_log10_mass_ratio": 0.24634535111086248,
+    "coverage_1sigma_log10_mass_ratio": 0.36666666666666664,
+    "coverage_2sigma_log10_mass_ratio": 0.8333333333333334,
+    "rmse_x_kpc": 0.5278737728059919,
+    "mae_x_kpc": 0.43655632039983716,
+    "coverage_1sigma_x_kpc": 0.36666666666666664,
+    "coverage_2sigma_x_kpc": 0.9333333333333333,
+    "rmse_y_kpc": 0.5266880154798507,
+    "mae_y_kpc": 0.4016432648806354,
+    "coverage_1sigma_y_kpc": 0.6333333333333333,
+    "coverage_2sigma_y_kpc": 0.9,
+    "rmse_z_kpc": 0.4741607882879857,
+    "mae_z_kpc": 0.39638000117289696,
+    "coverage_1sigma_z_kpc": 0.5666666666666667,
+    "coverage_2sigma_z_kpc": 0.8666666666666667,
+    "n_train": 90,
+    "n_test": 30
+  },
+  "example_prediction": {
+    "target_names": [
+      "log10_mass_ratio",
+      "x_kpc",
+      "y_kpc",
+      "z_kpc"
+    ],
+    "truth": [
+      0.6256,
+      -1.4009,
+      1.2546,
+      0.3348
+    ],
+    "prediction": [
+      0.2609,
+      -0.942,
+      0.23,
+      0.7486
+    ],
+    "uncertainty_sigma": [
+      0.162,
+      0.4096,
+      0.4771,
+      0.2803
+    ]
+  },
+  "assumptions": [
+    "Synthetic acceleration-like perturbation model",
+    "Tree-ensemble dispersion used as the current uncertainty estimate",
+    "Fast smoke-run configuration for repeatable local validation"
+  ]
+}
